@@ -2,7 +2,10 @@
 
 MiniMax H3 Ref2VA を M1 Max 64GB で検証したときの、リクエスト作成・実行・計測のスクリプトと、参照用の画像・音声です。
 
-- 対応するZennの記事: 準備中
+- 対応するZennの記事:
+  - [M1 Max 64GBのMacでMiniMax H3 Ref2VAを動かす：環境構築と最初の1本](https://zenn.dev/hiyori_akane/articles/mac-minimax-h3-ref2va-setup)
+  - [M1 Max 64GBでMiniMax H3 Ref2VAの参照を12ファイルまで増やしてみた](https://zenn.dev/hiyori_akane/articles/mac-minimax-h3-ref2va-12-references)
+  - [MiniMax H3 Ref2VAをM1 Max 64GBで比較：MLXとComfyUIの速度と品質](https://zenn.dev/hiyori_akane/articles/mac-minimax-h3-mlx-vs-comfyui)
 - 元の配布: note で配布していたファイル（GitHub に移しました）
 - ライセンス: スクリプトと、同梱の参照画像・音声（作者が自作したもの）は MIT License（`LICENSE`）です。モデルはこのリポジトリに含みません。
 
